@@ -1,0 +1,13 @@
+{
+  "itemGroup.aethergear": "Example Mod Tab",
+  "block.aethergear.example_block": "Example Block",
+  "item.aethergear.example_item": "Example Item",
+
+  "aethergear.configuration.title": "AetherGear Configs",
+  "aethergear.configuration.section.aethergear.common.toml": "AetherGear Configs",
+  "aethergear.configuration.section.aethergear.common.toml.title": "AetherGear Configs",
+  "aethergear.configuration.items": "Item List",
+  "aethergear.configuration.logDirtBlock": "Log Dirt Block",
+  "aethergear.configuration.magicNumberIntroduction": "Magic Number Text",
+  "aethergear.configuration.magicNumber": "Magic Number"
+}
